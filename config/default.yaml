@@ -1,7 +1,7 @@
 #cloud-config
 users:
   - name: holu
-    groups: users, admin
+    groups: docker, users, admin
     sudo: ALL=(ALL) NOPASSWD:ALL
     shell: /bin/bash
     ssh_authorized_keys:
